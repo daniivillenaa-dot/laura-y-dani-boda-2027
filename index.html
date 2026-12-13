@@ -1,140 +1,735 @@
 <!DOCTYPE html>
+
 <html lang="es">
+
 <head>
+
 <meta charset="UTF-8">
+
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<meta name="theme-color" content="#f5f1e9">
+
 <title>Laura & Dani | Nuestra boda</title>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+
 <style>
+
+:root{
+
+ --cream:#f5f1e9;
+
+ --white:#fcfaf6;
+
+ --olive:#68705b;
+
+ --dark:#4f5748;
+
+ --gold:#b3a78d;
+
+ --text:#66675d;
+
+}
+
 *{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-body{background:#f5f1e9;color:#515747;font-family:Montserrat,sans-serif;font-weight:300}
-.hero{min-height:100vh;display:flex;align-items:center;justify-content:center;text-align:center;padding:30px;background:linear-gradient(135deg,#777e6b,#c3bca9,#858b77);color:white;position:relative}
-.hero-content{max-width:700px}
-.eyebrow{text-transform:uppercase;letter-spacing:5px;font-size:11px;margin-bottom:35px}
-.monogram{font-family:'Cormorant Garamond',serif;font-size:110px;font-weight:300;line-height:1}
-.hero h1{font-family:'Cormorant Garamond',serif;font-size:clamp(48px,9vw,80px);font-weight:300;margin:20px 0}
-.hero-date{font-size:13px;letter-spacing:4px}
-.scroll{position:absolute;bottom:30px;font-size:10px;letter-spacing:3px}
-nav{display:flex;justify-content:center;flex-wrap:wrap;gap:25px;padding:22px;background:#f5f1e9;position:sticky;top:0;z-index:10;border-bottom:1px solid #e4dfd4}
-nav a{color:#626655;text-decoration:none;text-transform:uppercase;font-size:10px;letter-spacing:2px}
+
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+
+body{background:var(--cream);color:var(--text);font-family:Montserrat,sans-serif;font-weight:300}
+
+a{color:inherit}
+
+.hero{
+
+ min-height:95vh;display:flex;align-items:center;justify-content:center;
+
+ text-align:center;padding:35px 20px;color:white;position:relative;
+
+ background:linear-gradient(rgba(57,65,49,.35),rgba(57,65,49,.5)),
+
+ url('https://images.unsplash.com/photo-1519741497674-611481863552?w=1800') center/cover;
+
+}
+
+.hero-content{max-width:750px}
+
+.eyebrow,.small{font-size:10px;letter-spacing:4px;text-transform:uppercase}
+
+.eyebrow{margin-bottom:28px}
+
+.monogram{font-family:'Cormorant Garamond',serif;font-size:85px;font-weight:300}
+
+.hero h1{font-family:'Cormorant Garamond',serif;font-size:clamp(55px,10vw,95px);font-weight:300;line-height:1.1;margin:15px 0}
+
+.hero-date{letter-spacing:5px;font-size:12px;margin-top:25px}
+
+.hero-note{font-family:'Cormorant Garamond',serif;font-size:23px;margin-top:25px;font-style:italic}
+
+.scroll{position:absolute;bottom:30px;font-size:9px;letter-spacing:3px}
+
+nav{
+
+ display:flex;justify-content:center;flex-wrap:wrap;gap:22px;
+
+ padding:20px;background:rgba(245,241,233,.97);
+
+ position:sticky;top:0;z-index:10;border-bottom:1px solid #e6e0d4
+
+}
+
+nav a{text-decoration:none;text-transform:uppercase;font-size:9px;letter-spacing:1.5px;color:var(--dark)}
+
+nav a:hover{color:var(--gold)}
+
 section{padding:90px 22px;text-align:center}
-.inner{max-width:850px;margin:auto}
-.small{letter-spacing:4px;font-size:10px;color:#96947e;text-transform:uppercase;margin-bottom:20px}
-h2{font-family:'Cormorant Garamond',serif;font-size:clamp(42px,7vw,65px);font-weight:400;margin-bottom:25px;color:#555b49}
-.intro{max-width:620px;margin:auto;line-height:2;font-size:14px;color:#77776b}
-.divider{width:45px;height:1px;background:#aaa48f;margin:35px auto}
-.story{background:#f9f7f1}
-.story-text{max-width:620px;margin:auto;font-family:'Cormorant Garamond',serif;font-size:25px;line-height:1.7;color:#77776b}
+
+.inner{max-width:950px;margin:auto}
+
+.small{color:#99947e;margin-bottom:18px}
+
+h2{font-family:'Cormorant Garamond',serif;font-weight:400;font-size:clamp(42px,7vw,65px);color:var(--dark);margin-bottom:22px}
+
+.intro{max-width:650px;margin:auto;font-size:13px;line-height:2;color:#77776c}
+
+.divider{width:45px;height:1px;background:var(--gold);margin:30px auto}
+
+.story{background:var(--white)}
+
+.story-text{max-width:680px;margin:auto;font-family:'Cormorant Garamond',serif;font-size:25px;line-height:1.7;color:#77776b}
+
+.story-photo{width:100%;max-height:430px;object-fit:cover;margin-top:35px}
+
 .date{background:#e8e5da}
-.date-big{font-family:'Cormorant Garamond',serif;font-size:75px;margin:25px 0}
-.countdown{display:flex;justify-content:center;gap:35px;margin-top:40px}
-.count-item strong{display:block;font-family:'Cormorant Garamond',serif;font-size:43px;font-weight:400}
+
+.date-big{font-family:'Cormorant Garamond',serif;font-size:65px;margin:20px 0;color:var(--dark)}
+
+.countdown{display:flex;justify-content:center;gap:35px;margin-top:35px}
+
+.count-item strong{display:block;font-family:'Cormorant Garamond',serif;font-size:43px;font-weight:400;color:var(--dark)}
+
 .count-item span{font-size:9px;letter-spacing:2px;text-transform:uppercase}
-.details{display:grid;grid-template-columns:repeat(2,1fr);gap:25px;margin-top:45px}
-.detail{background:#eeebe2;padding:45px 25px;border:1px solid #e4dfd3}
-.detail h3{font-family:'Cormorant Garamond',serif;font-size:30px;font-weight:400;margin-bottom:15px}
-.detail p{font-size:12px;line-height:2;color:#77776b}
-.rsvp{background:#6b715e;color:white}
+
+.details{display:grid;grid-template-columns:repeat(2,1fr);gap:25px;margin-top:40px}
+
+.detail{background:#eeebe2;padding:35px 25px;border:1px solid #e4dfd3}
+
+.detail h3{font-family:'Cormorant Garamond',serif;font-size:32px;font-weight:400;color:var(--dark);margin-bottom:15px}
+
+.detail p{font-size:12px;line-height:2}
+
+.detail img{width:100%;height:210px;object-fit:cover;margin-bottom:22px}
+
+.button{
+
+ display:inline-block;padding:13px 23px;margin-top:20px;
+
+ border:1px solid var(--olive);color:var(--olive);
+
+ text-decoration:none;font-size:10px;letter-spacing:2px;text-transform:uppercase;
+
+ background:transparent;cursor:pointer;font-family:Montserrat,sans-serif
+
+}
+
+.button:hover{background:var(--olive);color:white}
+
+.olive{background:var(--olive);color:white}
+
+.olive h2{color:white}
+
+.olive .small{color:#ded9ca}
+
+.olive .intro{color:#f0ede5}
+
+.dress-image{width:100%;max-width:600px;max-height:350px;object-fit:cover;margin:30px auto}
+
+.faq{text-align:left;max-width:700px;margin:35px auto}
+
+.faq details{padding:18px 5px;border-bottom:1px solid #ded9ce}
+
+.faq summary{cursor:pointer;font-family:'Cormorant Garamond',serif;font-size:24px;color:var(--dark)}
+
+.faq p{font-size:12px;line-height:1.9;margin-top:12px}
+
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:35px}
+
+.gallery img{width:100%;height:220px;object-fit:cover}
+
+.gift-box{background:#eeebe2;padding:40px 20px;max-width:550px;margin:30px auto}
+
+.rsvp{background:#68705b;color:white}
+
 .rsvp h2{color:white}
-.rsvp .small{color:#d3d0c0}
-.rsvp .intro{color:#eeeae0}
-footer{text-align:center;padding:45px;background:#e8e5da;color:#77776b}
-.signature{font-family:'Cormorant Garamond',serif;font-size:36px;margin-bottom:10px}
-@media(max-width:600px){nav{gap:15px}nav a{font-size:9px}.details{grid-template-columns:1fr}.countdown{gap:18px}.count-item strong{font-size:34px}.date-big{font-size:55px}}
+
+.rsvp .small{color:#ded9ca}
+
+.rsvp .intro{color:#f0ede5}
+
+form{max-width:550px;margin:35px auto 0;text-align:left}
+
+label{display:block;font-size:11px;letter-spacing:1px;margin:20px 0 8px}
+
+input,textarea,select{
+
+ width:100%;padding:14px;background:#f9f7f1;border:1px solid #ded9ce;
+
+ font-family:Montserrat,sans-serif;font-size:12px;color:#555;outline:none;border-radius:0
+
+}
+
+textarea{min-height:90px;resize:vertical}
+
+form .button{background:#f5f1e9;color:#58604e;border:none;width:100%;margin-top:25px}
+
+form .button:hover{background:white}
+
+.form-note{font-size:10px;text-align:center;margin-top:15px;color:#e8e5da;line-height:1.8}
+
+footer{text-align:center;padding:55px 20px;background:#e8e5da;color:#77776b}
+
+.signature{font-family:'Cormorant Garamond',serif;font-size:42px;margin-bottom:10px}
+
+footer p{font-size:10px;letter-spacing:2px}
+
+.floating-share{
+
+ position:fixed;bottom:20px;right:20px;background:#68705b;color:white;
+
+ padding:14px 18px;border-radius:30px;text-decoration:none;
+
+ font-size:11px;z-index:20;box-shadow:0 3px 15px #0002
+
+}
+
+@media(max-width:650px){
+
+ nav{gap:13px;padding:15px 8px}
+
+ nav a{font-size:8px}
+
+ section{padding:70px 18px}
+
+ .details{grid-template-columns:1fr}
+
+ .countdown{gap:15px}
+
+ .count-item strong{font-size:32px}
+
+ .count-item span{font-size:8px}
+
+ .date-big{font-size:48px}
+
+ .gallery{grid-template-columns:repeat(2,1fr)}
+
+ .gallery img{height:150px}
+
+}
+
 </style>
+
 </head>
+
 <body>
 
 <header class="hero">
-<div class="hero-content">
-<div class="eyebrow">¡Nos casamos!</div>
-<div class="monogram">L & D</div>
-<h1>Laura & Dani</h1>
-<p class="hero-date">24 · 06 · 2027</p>
-</div>
-<div class="scroll">Nuestra historia continúa ↓</div>
+
+ <div class="hero-content">
+
+  <div class="eyebrow">Con mucha ilusión, os invitamos a celebrar</div>
+
+  <div class="monogram">L & D</div>
+
+  <h1>Laura & Dani</h1>
+
+  <p class="hero-date">24 · JUNIO · 2027</p>
+
+  <p class="hero-note">Una historia, un camino y toda una vida por delante.</p>
+
+ </div>
+
+ <div class="scroll">DESCUBRE NUESTRA HISTORIA ↓</div>
+
 </header>
 
 <nav>
-<a href="#nosotros">Nosotros</a>
-<a href="#fecha">La fecha</a>
-<a href="#detalles">El gran día</a>
-<a href="#ubicacion">Ubicación</a>
-<a href="#rsvp">Asistencia</a>
+
+ <a href="#nosotros">Nosotros</a>
+
+ <a href="#fecha">Fecha</a>
+
+ <a href="#detalles">El día</a>
+
+ <a href="#ubicacion">Ubicaciones</a>
+
+ <a href="#rsvp">Confirmar</a>
+
 </nav>
 
 <section id="nosotros" class="story">
-<div class="inner">
-<div class="small">13 años juntos</div>
-<h2>Una historia de dos</h2>
-<div class="divider"></div>
-<p class="story-text">Después de tantos años compartiendo momentos, aventuras, risas y sueños, ha llegado el momento de celebrar el comienzo de una nueva etapa.<br><br>Nos hace muchísima ilusión compartir este día con las personas que forman parte de nuestra historia.</p>
-</div>
+
+ <div class="inner">
+
+  <div class="small">13 años juntos</div>
+
+  <h2>Una historia de dos</h2>
+
+  <div class="divider"></div>
+
+  <p class="story-text">
+
+   Después de tantos años compartiendo momentos, aventuras, risas y sueños,
+
+   ha llegado el momento de celebrar el comienzo de una nueva etapa.
+
+   <br><br>
+
+   Trece años después, seguimos eligiéndonos cada día.
+
+   Y nos hace muchísima ilusión compartir este momento con las personas
+
+   que forman parte de nuestra historia.
+
+  </p>
+
+  <img class="story-photo" src="https://images.unsplash.com/photo-1519741497674-611481863552?w=1200" alt="Celebración de boda">
+
+ </div>
+
 </section>
 
 <section id="fecha" class="date">
-<div class="inner">
-<div class="small">Reserva la fecha</div>
-<h2>¡Ya queda menos!</h2>
-<div class="date-big">24 · 06 · 2027</div>
-<p class="intro">Tenemos una cita contigo para celebrar un día inolvidable.</p>
-<div class="countdown">
-<div class="count-item"><strong id="days">000</strong><span>Días</span></div>
-<div class="count-item"><strong id="hours">00</strong><span>Horas</span></div>
-<div class="count-item"><strong id="minutes">00</strong><span>Minutos</span></div>
-<div class="count-item"><strong id="seconds">00</strong><span>Segundos</span></div>
-</div>
-</div>
+
+ <div class="inner">
+
+  <div class="small">Reserva la fecha</div>
+
+  <h2>¡Ya queda menos!</h2>
+
+  <div class="date-big">24 · 06 · 2027</div>
+
+  <p class="intro">Tenemos una cita contigo para celebrar un día inolvidable.</p>
+
+  <div class="countdown">
+
+   <div class="count-item"><strong id="days">000</strong><span>Días</span></div>
+
+   <div class="count-item"><strong id="hours">00</strong><span>Horas</span></div>
+
+   <div class="count-item"><strong id="minutes">00</strong><span>Minutos</span></div>
+
+   <div class="count-item"><strong id="seconds">00</strong><span>Segundos</span></div>
+
+  </div>
+
+  <button class="button" onclick="addCalendar()">Guardar fecha en mi calendario</button>
+
+ </div>
+
 </section>
 
 <section id="detalles">
-<div class="inner">
-<div class="small">Todo lo que necesitas saber</div>
-<h2>El gran día</h2>
-<p class="intro">Queremos que disfrutes de cada momento. Aquí encontrarás toda la información para acompañarnos.</p>
-<div class="details">
-<div class="detail"><h3>La ceremonia</h3><p>24 de junio de 2027<br>Horario próximamente<br>Lugar próximamente</p></div>
-<div class="detail"><h3>La celebración</h3><p>Costa Brava<br>Horario próximamente<br>Más detalles muy pronto</p></div>
-</div>
-</div>
+
+ <div class="inner">
+
+  <div class="small">Todo lo que necesitas saber</div>
+
+  <h2>El gran día</h2>
+
+  <p class="intro">Queremos que disfrutes de cada momento. Aquí encontrarás toda la información para acompañarnos.</p>
+
+  <div class="details">
+
+   <div class="detail">
+
+    <img src="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?w=800" alt="Ceremonia">
+
+    <h3>La ceremonia</h3>
+
+    <p>24 de junio de 2027<br>13:00 h<br>Sant Fèlix de Sabadell<br>Plaça de Sant Roc</p>
+
+    <a class="button" href="https://www.google.com/maps/search/?api=1&query=Sant+Felix+Sabadell" target="_blank">Cómo llegar</a>
+
+   </div>
+
+   <div class="detail">
+
+    <img src="https://images.unsplash.com/photo-1519167758481-83f550bb49b3?w=800" alt="Celebración">
+
+    <h3>La celebración</h3>
+
+    <p>Costa Brava<br>Ubicación y horario pendientes de confirmar.</p>
+
+    <a class="button" href="#ubicacion">Ver información</a>
+
+   </div>
+
+  </div>
+
+ </div>
+
 </section>
 
 <section id="ubicacion" class="story">
-<div class="inner">
-<div class="small">Cómo llegar</div>
-<h2>Nos vemos en la Costa Brava</h2>
-<p class="intro">Muy pronto compartiremos las direcciones exactas, los mapas y toda la información necesaria para llegar.</p>
-</div>
+
+ <div class="inner">
+
+  <div class="small">Cómo llegar</div>
+
+  <h2>Nos vemos en la Costa Brava</h2>
+
+  <p class="intro">El transporte será por cuenta de cada invitado. Próximamente añadiremos la dirección exacta de la celebración y las indicaciones del aparcamiento.</p>
+
+  <div class="details">
+
+   <div class="detail">
+
+    <h3>Ceremonia</h3>
+
+    <p>Sant Fèlix de Sabadell<br>Plaça de Sant Roc</p>
+
+    <a class="button" href="https://www.google.com/maps/search/?api=1&query=Sant+Felix+Sabadell" target="_blank">Abrir mapa</a>
+
+   </div>
+
+   <div class="detail">
+
+    <h3>Parking y celebración</h3>
+
+    <p>Información del aparcamiento y dirección de la finca próximamente.</p>
+
+   </div>
+
+  </div>
+
+ </div>
+
+</section>
+
+<section>
+
+ <div class="inner">
+
+  <div class="small">Una ocasión especial</div>
+
+  <h2>Dress code</h2>
+
+  <p class="intro">Nos encantará veros elegantes y disfrutando de una celebración especial de verano.</p>
+
+  <img class="dress-image" src="https://images.unsplash.com/photo-1532712938310-34cb3982ef74?w=1200" alt="Inspiración boda elegante">
+
+  <p class="intro">Elegante · Verano · Celebración</p>
+
+  <div class="divider"></div>
+
+  <p class="intro">¡Los más pequeños también son bienvenidos! Queremos compartir este día con toda la familia.</p>
+
+ </div>
+
+</section>
+
+<section class="story" id="galeria">
+
+ <div class="inner">
+
+  <div class="small">Nuestros recuerdos</div>
+
+  <h2>Pequeños grandes momentos</h2>
+
+  <p class="intro">Una pequeña colección de recuerdos de nuestro camino juntos. Iremos incorporando nuestras fotografías favoritas.</p>
+
+  <div class="gallery">
+
+   <img src="https://images.unsplash.com/photo-1522673607200-164d1b6ce486?w=600" alt="Recuerdo">
+
+   <img src="https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?w=600" alt="Recuerdo">
+
+   <img src="https://images.unsplash.com/photo-1529636798458-92182e662485?w=600" alt="Recuerdo">
+
+  </div>
+
+ </div>
+
+</section>
+
+<section>
+
+ <div class="inner">
+
+  <div class="small">¿Tienes alguna duda?</div>
+
+  <h2>Preguntas frecuentes</h2>
+
+  <div class="faq">
+
+   <details><summary>¿Cómo llegamos a la boda?</summary><p>El transporte será propio. Compartiremos las direcciones y la información del aparcamiento.</p></details>
+
+   <details><summary>¿Pueden venir niños?</summary><p>¡Por supuesto! Los niños son bienvenidos.</p></details>
+
+   <details><summary>¿Cómo confirmo mi asistencia?</summary><p>Rellena el formulario individual de esta página antes del 28 de febrero de 2027.</p></details>
+
+   <details><summary>¿Qué hago si tengo alguna intolerancia?</summary><p>Indícalo en el formulario para que podamos comunicarlo al restaurante.</p></details>
+
+   <details><summary>¿Puedo sugerir una canción?</summary><p>¡Claro! Déjanos tu canción favorita en el formulario.</p></details>
+
+  </div>
+
+ </div>
+
+</section>
+
+<section class="story">
+
+ <div class="inner">
+
+  <div class="small">Un detalle para nosotros</div>
+
+  <h2>Regalos</h2>
+
+  <div class="gift-box">
+
+   <p class="intro">Lo más importante para nosotros es compartir este día contigo. Si además quieres tener un detalle, te dejamos nuestros datos:</p>
+
+   <p style="margin-top:25px;font-size:12px;letter-spacing:2px">ES84 0182 8675 9902 0213 3706</p>
+
+   <button class="button" onclick="copyIBAN()">Copiar IBAN</button>
+
+   <p id="copyMessage" style="font-size:11px;margin-top:12px"></p>
+
+  </div>
+
+ </div>
+
 </section>
 
 <section id="rsvp" class="rsvp">
-<div class="inner">
-<div class="small">Queremos contar contigo</div>
-<h2>¿Nos acompañas?</h2>
-<p class="intro">Tu presencia hará que este día sea todavía más especial. Próximamente habilitaremos aquí el formulario para confirmar tu asistencia.</p>
-</div>
+
+ <div class="inner">
+
+  <div class="small">Antes del 28 de febrero de 2027</div>
+
+  <h2>¿Nos acompañas?</h2>
+
+  <p class="intro">Nos hace muchísima ilusión compartir este día contigo. Confírmanos individualmente tu asistencia.</p>
+
+  <form id="rsvpForm">
+
+   <label for="name">Nombre y apellidos *</label>
+
+   <input id="name" name="nombre" required placeholder="Tu nombre completo">
+
+   <label for="attendance">¿Podrás acompañarnos? *</label>
+
+   <select id="attendance" name="asistencia" required>
+
+    <option value="">Selecciona una opción</option>
+
+    <option value="Sí, asistiré">Sí, allí estaré</option>
+
+    <option value="No podré asistir">Lo siento, no podré asistir</option>
+
+   </select>
+
+   <label for="allergies">¿Tienes alguna alergia, intolerancia o necesidad alimentaria?</label>
+
+   <textarea id="allergies" name="intolerancias" placeholder="Indícanoslo para comunicárselo al restaurante. Si no tienes ninguna, déjalo en blanco."></textarea>
+
+   <label for="song">¿Qué canción no puede faltar en nuestra fiesta?</label>
+
+   <input id="song" name="cancion" placeholder="Canción y artista">
+
+   <button type="submit" class="button">Enviar confirmación</button>
+
+   <p class="form-note" id="formMessage">La fecha límite para confirmar es el 28/02/2027.<br>Gracias por ayudarnos a preparar este día.</p>
+
+  </form>
+
+ </div>
+
 </section>
 
 <footer>
-<div class="signature">Laura & Dani</div>
-<p>24 · 06 · 2027</p>
-<div class="divider"></div>
-<p>CON TODO NUESTRO CARIÑO ♡</p>
+
+ <div class="signature">Laura & Dani</div>
+
+ <p>24 · 06 · 2027</p>
+
+ <div class="divider"></div>
+
+ <p>CON TODO NUESTRO CARIÑO ♡</p>
+
+ <p style="margin-top:20px">¡Tenemos muchas ganas de celebrarlo contigo!</p>
+
 </footer>
 
+<a class="floating-share" href="#" onclick="shareWedding(event)">Compartir ♡</a>
+
 <script>
-const weddingDate=new Date('2027-06-24T12:00:00+02:00').getTime();
+
+const weddingDate=new Date('2027-06-24T13:00:00+02:00').getTime();
+
 function updateCountdown(){
-const distance=weddingDate-Date.now();
-if(distance<=0)return;
-document.getElementById('days').textContent=Math.floor(distance/86400000);
-document.getElementById('hours').textContent=String(Math.floor(distance/3600000)%24).padStart(2,'0');
-document.getElementById('minutes').textContent=String(Math.floor(distance/60000)%60).padStart(2,'0');
-document.getElementById('seconds').textContent=String(Math.floor(distance/1000)%60).padStart(2,'0');
+
+ const distance=weddingDate-Date.now();
+
+ if(distance<=0){
+
+  document.getElementById('days').textContent='0';
+
+  document.getElementById('hours').textContent='00';
+
+  document.getElementById('minutes').textContent='00';
+
+  document.getElementById('seconds').textContent='00';
+
+  return;
+
+ }
+
+ document.getElementById('days').textContent=Math.floor(distance/86400000);
+
+ document.getElementById('hours').textContent=String(Math.floor(distance/3600000)%24).padStart(2,'0');
+
+ document.getElementById('minutes').textContent=String(Math.floor(distance/60000)%60).padStart(2,'0');
+
+ document.getElementById('seconds').textContent=String(Math.floor(distance/1000)%60).padStart(2,'0');
+
 }
+
 updateCountdown();
+
 setInterval(updateCountdown,1000);
+
+function addCalendar(){
+
+ const start='20270624T110000Z';
+
+ const end='20270624T220000Z';
+
+ const url='https://calendar.google.com/calendar/render?action=TEMPLATE&text='+encodeURIComponent('Boda Laura & Dani')+'&dates='+start+'/'+end+'&details='+encodeURIComponent('¡Nos casamos! Nos hace mucha ilusión compartir este día contigo.');
+
+ window.open(url,'_blank');
+
+}
+
+async function shareWedding(event){
+
+ event.preventDefault();
+
+ const data={
+
+  title:'Laura & Dani | Nuestra boda',
+
+  text:'¡Nos casamos! Nos hace mucha ilusión compartir este día contigo. 24 de junio de 2027.',
+
+  url:window.location.href
+
+ };
+
+ if(navigator.share){
+
+  try{await navigator.share(data)}catch(e){}
+
+ }else if(navigator.clipboard){
+
+  await navigator.clipboard.writeText(window.location.href);
+
+  alert('¡Enlace copiado! Ya puedes compartirlo por WhatsApp.');
+
+ }else{
+
+  window.open('https://wa.me/?text='+encodeURIComponent(data.text+' '+data.url),'_blank');
+
+ }
+
+}
+
+function copyIBAN(){
+
+ const iban='ES84 0182 8675 9902 0213 3706';
+
+ navigator.clipboard.writeText(iban).then(()=>{
+
+  document.getElementById('copyMessage').textContent='IBAN copiado correctamente ♡';
+
+ }).catch(()=>{
+
+  document.getElementById('copyMessage').textContent='Selecciona y copia el IBAN manualmente.';
+
+ });
+
+}
+
+/*
+
+FORMULARIO:
+
+Para guardar respuestas, crea una cuenta gratuita en Formspree.
+
+Sustituye TU_ID_FORMSPREE por el identificador real de tu formulario.
+
+*/
+
+document.getElementById('rsvpForm').addEventListener('submit',async function(e){
+
+ e.preventDefault();
+
+ const formMessage=document.getElementById('formMessage');
+
+ const endpoint='https://formspree.io/f/TU_ID_FORMSPREE';
+
+ if(endpoint.includes('TU_ID_FORMSPREE')){
+
+  formMessage.textContent='El diseño del formulario está listo, pero falta conectarlo para recibir las respuestas. ¡Próximamente!';
+
+  return;
+
+ }
+
+ const button=this.querySelector('button');
+
+ button.disabled=true;
+
+ button.textContent='Enviando...';
+
+ try{
+
+  const response=await fetch(endpoint,{
+
+   method:'POST',
+
+   body:new FormData(this),
+
+   headers:{'Accept':'application/json'}
+
+  });
+
+  if(response.ok){
+
+   formMessage.textContent='¡Muchas gracias! Hemos recibido tu confirmación ♡';
+
+   this.reset();
+
+  }else{
+
+   formMessage.textContent='No hemos podido enviar la respuesta. Inténtalo de nuevo.';
+
+  }
+
+ }catch(error){
+
+  formMessage.textContent='Ha ocurrido un error. Inténtalo de nuevo.';
+
+ }
+
+ button.disabled=false;
+
+ button.textContent='Enviar confirmación';
+
+});
+
 </script>
+
 </body>
+
 </html>
