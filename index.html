@@ -12,9 +12,9 @@
 
   <meta name="description" content="Ens casem! Ens encantaria compartir aquest dia tan especial amb vosaltres. Laura i Dani, 24 de juny de 2027.">
 
-  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.googleapis.com/">
 
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin>
 
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
 
@@ -323,6 +323,36 @@
       color: var(--olive);
 
       margin-top: 25px;
+
+    }
+
+    .story-portraits {
+
+      display: grid;
+
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+
+      gap: 18px;
+
+      max-width: 760px;
+
+      margin: 38px auto 0;
+
+    }
+
+    .story-portraits img {
+
+      display: block;
+
+      width: 100%;
+
+      height: 340px;
+
+      object-fit: cover;
+
+      object-position: center;
+
+      box-shadow: 0 12px 30px rgba(54,48,36,.10);
 
     }
 
@@ -960,6 +990,29 @@
 
     }
 
+    .playlist-embed {
+      width: 100%;
+      max-width: 520px;
+      margin: 0 auto;
+      overflow: hidden;
+      border-radius: 12px;
+      background: var(--sand);
+      box-shadow: 0 8px 24px rgba(54,48,36,.10);
+    }
+
+    .playlist-embed iframe {
+      display: block;
+      width: 100%;
+      min-height: 352px;
+      border: 0;
+    }
+
+    .playlist-caption a {
+      color: var(--olive);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
     /* REGAL */
 
     .gift {
@@ -1302,6 +1355,18 @@
 
       }
 
+      .story-portraits {
+
+        gap: 12px;
+
+      }
+
+      .story-portraits img {
+
+        height: 230px;
+
+      }
+
       .gallery-grid {
 
         grid-template-columns: 1fr 1fr;
@@ -1370,11 +1435,47 @@
 
     }
 
+  
+    /* INTRO CINEMATOGRÀFICA */
+    body.intro-active { overflow: hidden; }
+    .intro-screen {
+      position: fixed; inset: 0; z-index: 9999;
+      display: flex; align-items: center; justify-content: center;
+      background: #171914; opacity: 1; visibility: visible;
+      transition: opacity 1s ease, visibility 1s ease;
+    }
+    .intro-screen.is-leaving { opacity: 0; visibility: hidden; pointer-events: none; }
+    .intro-screen video {
+      width: 100%; height: 100%; object-fit: contain;
+      display: block; background: #171914;
+    }
+    .intro-enter {
+      position: absolute; right: max(22px, env(safe-area-inset-right));
+      bottom: max(24px, env(safe-area-inset-bottom));
+      border: 1px solid rgba(255,255,255,.72); border-radius: 999px;
+      padding: 11px 20px; background: rgba(30,32,27,.42); color: #fffefa;
+      font: 500 10px 'Montserrat', sans-serif; letter-spacing: 2px;
+      text-transform: uppercase; cursor: pointer; backdrop-filter: blur(8px);
+    }
+    .intro-enter:hover { background: rgba(30,32,27,.72); }
+    @media (max-width: 700px) {
+      .intro-screen video { object-fit: contain; }
+      .intro-enter { right: 18px; bottom: max(20px, env(safe-area-inset-bottom)); }
+    }
+
   </style>
 
 </head>
 
-<body>
+<body class="intro-active">
+  <!-- INTRO: vídeo de benvinguda -->
+  <div class="intro-screen" id="intro-screen" aria-label="Vídeo de benvinguda">
+    <video id="intro-video" autoplay muted playsinline webkit-playsinline preload="metadata">
+      <source src="intro-laura-dani.mp4" type="video/mp4">
+    </video>
+    <button class="intro-enter" id="intro-enter" type="button">Entrar a la web</button>
+  </div>
+
 
   <!-- PORTADA -->
 
@@ -1445,6 +1546,14 @@
       </p>
 
       <div class="story-number">13 anys d'amor</div>
+
+      <div class="story-portraits" aria-label="Retrats de Laura i Dani">
+
+        <img src="IMG_4629.webp" alt="Dani durant la posta de sol" loading="lazy">
+
+        <img src="IMG_4633.webp" alt="Laura durant la posta de sol" loading="lazy">
+
+      </div>
 
     </div>
 
@@ -1622,7 +1731,7 @@
 
               src="https://3.bp.blogspot.com/-3Bw5lud0b5E/UHMOsSdtHeI/AAAAAAAAABo/vvnX3X-QDtQ/s1600/0040.jpg"
 
-              alt="Mas de Sant Jaume, a Vilanova del Vallès"
+              alt="Mas de Sant Lleí, a Vilanova del Vallès"
 
               loading="lazy">
 
@@ -1634,7 +1743,7 @@
 
             <div class="eyebrow">I després... a celebrar-ho!</div>
 
-            <h3>Mas de Sant Jaume</h3>
+            <h3>Mas de Sant Lleí</h3>
 
             <p>
 
@@ -1658,7 +1767,7 @@
 
             <a class="map-button"
 
-               href="https://www.google.com/maps/search/?api=1&query=Mas+de+Sant+Jaume+Vilanova+del+Valles"
+               href="https://www.google.com/maps/search/?api=1&query=Mas+de+Sant+Llei+Vilanova+del+Valles"
 
                target="_blank" rel="noopener">
 
@@ -1676,7 +1785,7 @@
 
         <strong>Com arribar-hi?</strong><br>
 
-        El desplaçament es farà amb transport propi. Mas de Sant Jaume
+        El desplaçament es farà amb transport propi. Mas de Sant Lleí
 
         disposa d'aparcament gratuït per als convidats.
 
@@ -1812,23 +1921,23 @@
 
         <h2>La nostra galeria</h2>
 
-        <p>Ben aviat hi trobareu alguns dels nostres moments preferits.</p>
+        <p>Alguns dels moments que ens han portat fins aquí.</p>
 
       </div>
 
       <div class="gallery-grid">
 
-        <img src="https://images.unsplash.com/photo-1529636798458-92182e662485?auto=format&fit=crop&w=800&q=80" alt="Moment romàntic" loading="lazy">
+        <img src="IMG_4632.webp" alt="Laura i Dani junts durant la posta de sol" loading="lazy">
 
-        <img src="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?auto=format&fit=crop&w=800&q=80" alt="Celebració d'amor" loading="lazy">
+        <img src="IMG_4628%20(1).jpg" alt="El moment de la pedida de mà" loading="lazy">
 
-        <img src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=800&q=80" alt="Decoració de casament" loading="lazy">
+        <img src="IMG_4631%20(1).jpg" alt="Detall de l'anell de compromís" loading="lazy">
 
       </div>
 
       <p class="gallery-note">
 
-        Aquestes imatges són provisionals. Més endavant hi afegirem les nostres fotografies.
+Petits records d'una història que continua creixent.
 
       </p>
 
@@ -1852,45 +1961,36 @@
 
       </div>
 
-      <div class="playlist-card">
-
+   <div class="playlist-card">
         <a class="playlist-link"
-
-           href="https://open.spotify.com/playlist/31ib9GbR8x6fOmzazHCkTk?si=tGo_b3ABRXSOENu28KzofQ&utm_source=copy-link&pt=64b27eb0588fcdf8783677344cea3919&pi=MmobbMIPTs-u8"
-
-           target="_blank" rel="noopener"
-
-           aria-label="Obrir la nostra playlist a Spotify">
-
-          <img
-
-            src="https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84/31ib9GbR8x6fOmzazHCkTk"
-
-            alt="Portada de la playlist de Laura i Dani a Spotify"
-
-            loading="lazy">
-
+           href="https://open.spotify.com/playlist/31ib9GbR8x6fOmzazHCkTk"
+           target="_blank" rel="noopener noreferrer"
+           aria-label="Obrir la playlist de Laura i Dani a Spotify">
+          <img src="IMG_4660.webp" alt="Imatge de la playlist de la boda de Laura i Dani" loading="lazy">
           <span class="playlist-overlay">
-
             <span class="playlist-play">▶</span>
-
           </span>
-
         </a>
 
+        <div class="playlist-embed">
+          <iframe
+            src="https://open.spotify.com/embed/playlist/31ib9GbR8x6fOmzazHCkTk?utm_source=generator&theme=0"
+            title="Playlist de Laura i Dani a Spotify"
+            width="100%"
+            height="352"
+            frameborder="0"
+            allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+            loading="lazy">
+          </iframe>
+        </div>
+
         <p class="playlist-caption">
-
-          <strong>Obriu la playlist a Spotify</strong><br>
-
-          Feu clic a la portada per escoltar-la.
-
+          <strong>La banda sonora de Laura & Dani</strong><br>
+          Podeu escoltar-la aquí mateix o
+          <a href="https://open.spotify.com/playlist/31ib9GbR8x6fOmzazHCkTk"
+             target="_blank" rel="noopener noreferrer">obrir-la directament a Spotify ↗</a>.
         </p>
-
-      </div>
-
-    </div>
-
-  </section>
+      </div></section>
 
   <!-- REGAL -->
 
@@ -2020,7 +2120,7 @@
 
             a l'església de Sant Fèlix de Sabadell i, després, ens trobarem a
 
-            Mas de Sant Jaume per continuar la celebració.
+            Mas de Sant Lleí per continuar la celebració.
 
           </div>
 
@@ -2032,7 +2132,7 @@
 
           <div class="faq-answer">
 
-            Sí! Mas de Sant Jaume disposa d'aparcament gratuït per als convidats.
+            Sí! Mas de Sant Lleí disposa d'aparcament gratuït per als convidats.
 
           </div>
 
@@ -2133,6 +2233,28 @@
   </footer>
 
   <script>
+    // TANCAR LA INTRO I MOSTRAR LA WEB
+    (function () {
+      const intro = document.getElementById('intro-screen');
+      const video = document.getElementById('intro-video');
+      const enter = document.getElementById('intro-enter');
+      let closed = false;
+      function closeIntro() {
+        if (closed) return;
+        closed = true;
+        intro.classList.add('is-leaving');
+        document.body.classList.remove('intro-active');
+        window.setTimeout(() => intro.remove(), 1100);
+      }
+      enter.addEventListener('click', closeIntro);
+      video.addEventListener('ended', closeIntro);
+      video.addEventListener('error', closeIntro);
+      const playAttempt = video.play();
+      if (playAttempt && typeof playAttempt.catch === 'function') {
+        playAttempt.catch(() => { /* El botó permet entrar si el navegador bloqueja l'autoplay. */ });
+      }
+    })();
+
 
     // COMPTE ENRERE
 
