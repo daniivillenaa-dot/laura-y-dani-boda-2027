@@ -16,7 +16,7 @@
 
   <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin>
 
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700\&family=Montserrat:wght@300;400;500;600\&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
 
   <style>
 
@@ -160,7 +160,7 @@
 
         linear-gradient(rgba(25,30,23,.32), rgba(25,30,23,.45)),
 
-        url('https://images.unsplash.com/photo-1519741497674-611481863552?auto=format\&fit=crop\&w=2000\&q=85') center/cover;
+        url('https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=2000&q=85') center/cover;
 
     }
 
@@ -358,7 +358,7 @@
 
         linear-gradient(rgba(52,55,46,.30), rgba(52,55,46,.45)),
 
-        url('https://images.unsplash.com/photo-1516280440614-37939bbacd81?auto=format\&fit=crop\&w=1400\&q=85') center/cover;
+        url('https://images.unsplash.com/photo-1516280440614-37939bbacd81?auto=format&fit=crop&w=1400&q=85') center/cover;
 
       display: flex;
 
@@ -424,7 +424,7 @@
 
         linear-gradient(rgba(233,229,218,.93), rgba(233,229,218,.93)),
 
-        url('https://images.unsplash.com/photo-1519741497674-611481863552?auto=format\&fit=crop\&w=1800\&q=80') center/cover;
+        url('https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=1800&q=80') center/cover;
 
       text-align: center;
 
@@ -960,6 +960,29 @@
 
     }
 
+    .playlist-embed {
+      width: 100%;
+      max-width: 520px;
+      margin: 0 auto;
+      overflow: hidden;
+      border-radius: 12px;
+      background: var(--sand);
+      box-shadow: 0 8px 24px rgba(54,48,36,.10);
+    }
+
+    .playlist-embed iframe {
+      display: block;
+      width: 100%;
+      min-height: 352px;
+      border: 0;
+    }
+
+    .playlist-caption a {
+      color: var(--olive);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
     /* REGAL */
 
     .gift {
@@ -1405,7 +1428,7 @@
 <body class="intro-active">
   <!-- INTRO: vídeo de benvinguda -->
   <div class="intro-screen" id="intro-screen" aria-label="Vídeo de benvinguda">
-    <video id="intro-video" autoplay muted playsinline preload="auto">
+    <video id="intro-video" autoplay muted playsinline webkit-playsinline preload="metadata">
       <source src="intro-laura-dani.mp4" type="video/mp4">
     </video>
     <button class="intro-enter" id="intro-enter" type="button">Entrar a la web</button>
@@ -1600,7 +1623,7 @@
 
             <img
 
-              src="https://st3.idealista.com/news/archivos/styles/fullwidth_xl/public/2022-02/sabadell_centro.jpg?VersionId=97BZvelfWEIvakPbroojz9GPRTbTfO0d\&itok=Mu_fpFEc"
+              src="https://st3.idealista.com/news/archivos/styles/fullwidth_xl/public/2022-02/sabadell_centro.jpg?VersionId=97BZvelfWEIvakPbroojz9GPRTbTfO0d&itok=Mu_fpFEc"
 
               alt="Església de Sant Fèlix a la plaça de Sant Roc de Sabadell"
 
@@ -1636,9 +1659,9 @@
 
             <a class="map-button"
 
-               href="https://www.google.com/maps/search/?api=1\&query=Esglesia+Sant+Felix+Sabadell"
+               href="https://www.google.com/maps/search/?api=1&query=Esglesia+Sant+Felix+Sabadell"
 
-               target="\_blank" rel="noopener">
+               target="_blank" rel="noopener">
 
               Com arribar-hi ↗
 
@@ -1694,9 +1717,9 @@
 
             <a class="map-button"
 
-               href="https://www.google.com/maps/search/?api=1\&query=Mas+de+Sant+Jaume+Vilanova+del+Valles"
+               href="https://www.google.com/maps/search/?api=1&query=Mas+de+Sant+Jaume+Vilanova+del+Valles"
 
-               target="\_blank" rel="noopener">
+               target="_blank" rel="noopener">
 
               Com arribar-hi ↗
 
@@ -1854,11 +1877,11 @@
 
       <div class="gallery-grid">
 
-        <img src="https://images.unsplash.com/photo-1529636798458-92182e662485?auto=format\&fit=crop\&w=800\&q=80" alt="Moment romàntic" loading="lazy">
+        <img src="https://images.unsplash.com/photo-1529636798458-92182e662485?auto=format&fit=crop&w=800&q=80" alt="Moment romàntic" loading="lazy">
 
-        <img src="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?auto=format\&fit=crop\&w=800\&q=80" alt="Celebració d'amor" loading="lazy">
+        <img src="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?auto=format&fit=crop&w=800&q=80" alt="Celebració d'amor" loading="lazy">
 
-        <img src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format\&fit=crop\&w=800\&q=80" alt="Decoració de casament" loading="lazy">
+        <img src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=800&q=80" alt="Decoració de casament" loading="lazy">
 
       </div>
 
@@ -1889,31 +1912,25 @@
       </div>
 
    <div class="playlist-card">
+        <div class="playlist-embed">
+          <iframe
+            src="https://open.spotify.com/embed/playlist/31ib9GbR8x6fOmzazHCkTk?utm_source=generator&theme=0"
+            title="Playlist de Laura i Dani a Spotify"
+            width="100%"
+            height="352"
+            frameborder="0"
+            allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+            loading="lazy">
+          </iframe>
+        </div>
 
-  <a class="playlist-link"
-     href="https://open.spotify.com/playlist/31ib9GbR8x6fOmzazHCkTk"
-     target="_blank" rel="noopener"
-     aria-label="Obrir la nostra playlist a Spotify">
-
-    <img
-      src="playlist-laura-dani.webp"
-      alt="Portada de la playlist de Laura y Dani"
-      loading="lazy">
-
-    <span class="playlist-overlay">
-      <span class="playlist-play">▶</span>
-    </span>
-
-  </a>
-
-  <p class="playlist-caption">
-    <strong>Obriu la playlist a Spotify</strong><br>
-    Feu clic a la portada per escoltar-la.
-  </p>
-
-</div>
-
-  </section>
+        <p class="playlist-caption">
+          <strong>La banda sonora de Laura & Dani</strong><br>
+          Podeu escoltar-la aquí mateix o
+          <a href="https://open.spotify.com/playlist/31ib9GbR8x6fOmzazHCkTk"
+             target="_blank" rel="noopener noreferrer">obrir-la directament a Spotify ↗</a>.
+        </p>
+      </div></section>
 
   <!-- REGAL -->
 
