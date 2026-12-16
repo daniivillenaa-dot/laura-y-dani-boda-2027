@@ -12,11 +12,11 @@
 
   <meta name="description" content="Ens casem! Ens encantaria compartir aquest dia tan especial amb vosaltres. Laura i Dani, 24 de juny de 2027.">
 
-  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.googleapis.com/">
 
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin>
 
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700\&family=Montserrat:wght@300;400;500;600\&display=swap" rel="stylesheet">
 
   <style>
 
@@ -160,7 +160,7 @@
 
         linear-gradient(rgba(25,30,23,.32), rgba(25,30,23,.45)),
 
-        url('https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=2000&q=85') center/cover;
+        url('https://images.unsplash.com/photo-1519741497674-611481863552?auto=format\&fit=crop\&w=2000\&q=85') center/cover;
 
     }
 
@@ -358,7 +358,7 @@
 
         linear-gradient(rgba(52,55,46,.30), rgba(52,55,46,.45)),
 
-        url('https://images.unsplash.com/photo-1516280440614-37939bbacd81?auto=format&fit=crop&w=1400&q=85') center/cover;
+        url('https://images.unsplash.com/photo-1516280440614-37939bbacd81?auto=format\&fit=crop\&w=1400\&q=85') center/cover;
 
       display: flex;
 
@@ -424,7 +424,7 @@
 
         linear-gradient(rgba(233,229,218,.93), rgba(233,229,218,.93)),
 
-        url('https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=1800&q=80') center/cover;
+        url('https://images.unsplash.com/photo-1519741497674-611481863552?auto=format\&fit=crop\&w=1800\&q=80') center/cover;
 
       text-align: center;
 
@@ -1370,11 +1370,47 @@
 
     }
 
+  
+    /* INTRO CINEMATOGRÀFICA */
+    body.intro-active { overflow: hidden; }
+    .intro-screen {
+      position: fixed; inset: 0; z-index: 9999;
+      display: flex; align-items: center; justify-content: center;
+      background: #171914; opacity: 1; visibility: visible;
+      transition: opacity 1s ease, visibility 1s ease;
+    }
+    .intro-screen.is-leaving { opacity: 0; visibility: hidden; pointer-events: none; }
+    .intro-screen video {
+      width: 100%; height: 100%; object-fit: contain;
+      display: block; background: #171914;
+    }
+    .intro-enter {
+      position: absolute; right: max(22px, env(safe-area-inset-right));
+      bottom: max(24px, env(safe-area-inset-bottom));
+      border: 1px solid rgba(255,255,255,.72); border-radius: 999px;
+      padding: 11px 20px; background: rgba(30,32,27,.42); color: #fffefa;
+      font: 500 10px 'Montserrat', sans-serif; letter-spacing: 2px;
+      text-transform: uppercase; cursor: pointer; backdrop-filter: blur(8px);
+    }
+    .intro-enter:hover { background: rgba(30,32,27,.72); }
+    @media (max-width: 700px) {
+      .intro-screen video { object-fit: contain; }
+      .intro-enter { right: 18px; bottom: max(20px, env(safe-area-inset-bottom)); }
+    }
+
   </style>
 
 </head>
 
-<body>
+<body class="intro-active">
+  <!-- INTRO: vídeo de benvinguda -->
+  <div class="intro-screen" id="intro-screen" aria-label="Vídeo de benvinguda">
+    <video id="intro-video" autoplay muted playsinline preload="auto">
+      <source src="intro-laura-dani.mp4" type="video/mp4">
+    </video>
+    <button class="intro-enter" id="intro-enter" type="button">Entrar a la web</button>
+  </div>
+
 
   <!-- PORTADA -->
 
@@ -1564,7 +1600,7 @@
 
             <img
 
-              src="https://st3.idealista.com/news/archivos/styles/fullwidth_xl/public/2022-02/sabadell_centro.jpg?VersionId=97BZvelfWEIvakPbroojz9GPRTbTfO0d&itok=Mu_fpFEc"
+              src="https://st3.idealista.com/news/archivos/styles/fullwidth_xl/public/2022-02/sabadell_centro.jpg?VersionId=97BZvelfWEIvakPbroojz9GPRTbTfO0d\&itok=Mu_fpFEc"
 
               alt="Església de Sant Fèlix a la plaça de Sant Roc de Sabadell"
 
@@ -1600,9 +1636,9 @@
 
             <a class="map-button"
 
-               href="https://www.google.com/maps/search/?api=1&query=Esglesia+Sant+Felix+Sabadell"
+               href="https://www.google.com/maps/search/?api=1\&query=Esglesia+Sant+Felix+Sabadell"
 
-               target="_blank" rel="noopener">
+               target="\_blank" rel="noopener">
 
               Com arribar-hi ↗
 
@@ -1658,9 +1694,9 @@
 
             <a class="map-button"
 
-               href="https://www.google.com/maps/search/?api=1&query=Mas+de+Sant+Jaume+Vilanova+del+Valles"
+               href="https://www.google.com/maps/search/?api=1\&query=Mas+de+Sant+Jaume+Vilanova+del+Valles"
 
-               target="_blank" rel="noopener">
+               target="\_blank" rel="noopener">
 
               Com arribar-hi ↗
 
@@ -1818,11 +1854,11 @@
 
       <div class="gallery-grid">
 
-        <img src="https://images.unsplash.com/photo-1529636798458-92182e662485?auto=format&fit=crop&w=800&q=80" alt="Moment romàntic" loading="lazy">
+        <img src="https://images.unsplash.com/photo-1529636798458-92182e662485?auto=format\&fit=crop\&w=800\&q=80" alt="Moment romàntic" loading="lazy">
 
-        <img src="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?auto=format&fit=crop&w=800&q=80" alt="Celebració d'amor" loading="lazy">
+        <img src="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?auto=format\&fit=crop\&w=800\&q=80" alt="Celebració d'amor" loading="lazy">
 
-        <img src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=800&q=80" alt="Decoració de casament" loading="lazy">
+        <img src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format\&fit=crop\&w=800\&q=80" alt="Decoració de casament" loading="lazy">
 
       </div>
 
@@ -1856,9 +1892,9 @@
 
         <a class="playlist-link"
 
-           href="https://open.spotify.com/playlist/31ib9GbR8x6fOmzazHCkTk?si=tGo_b3ABRXSOENu28KzofQ&utm_source=copy-link&pt=64b27eb0588fcdf8783677344cea3919&pi=MmobbMIPTs-u8"
+           href="https://open.spotify.com/playlist/31ib9GbR8x6fOmzazHCkTk?si=tGo_b3ABRXSOENu28KzofQ\&utm_source=copy-link\&pt=64b27eb0588fcdf8783677344cea3919\&pi=MmobbMIPTs-u8"
 
-           target="_blank" rel="noopener"
+           target="\_blank" rel="noopener"
 
            aria-label="Obrir la nostra playlist a Spotify">
 
@@ -1872,7 +1908,7 @@
 
           <span class="playlist-overlay">
 
-            <span class="playlist-play">▶</span>
+            <span class="playlist-play">https://fonts.gstatic.com/s/e/notoemoji/17.0/25b6/32.png</span>
 
           </span>
 
@@ -2133,6 +2169,28 @@
   </footer>
 
   <script>
+    // TANCAR LA INTRO I MOSTRAR LA WEB
+    (function () {
+      const intro = document.getElementById('intro-screen');
+      const video = document.getElementById('intro-video');
+      const enter = document.getElementById('intro-enter');
+      let closed = false;
+      function closeIntro() {
+        if (closed) return;
+        closed = true;
+        intro.classList.add('is-leaving');
+        document.body.classList.remove('intro-active');
+        window.setTimeout(() => intro.remove(), 1100);
+      }
+      enter.addEventListener('click', closeIntro);
+      video.addEventListener('ended', closeIntro);
+      video.addEventListener('error', closeIntro);
+      const playAttempt = video.play();
+      if (playAttempt && typeof playAttempt.catch === 'function') {
+        playAttempt.catch(() => { /* El botó permet entrar si el navegador bloqueja l'autoplay. */ });
+      }
+    })();
+
 
     // COMPTE ENRERE
 
