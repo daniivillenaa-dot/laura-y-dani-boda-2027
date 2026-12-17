@@ -16,7 +16,7 @@
 
   <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin>
 
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700\&family=Montserrat:wght@300;400;500;600\&display=swap" rel="stylesheet">
 
   <style>
 
@@ -157,7 +157,9 @@
       padding: 30px 20px;
 
       background:
-        linear-gradient(180deg, rgba(28,31,24,.34), rgba(28,31,24,.56)),
+
+        linear-gradient(rgba(25,30,23,.32), rgba(25,30,23,.45)),
+
         url('IMG_4631%20(1).jpg') center 54% / cover no-repeat;
 
     }
@@ -356,7 +358,7 @@
 
         linear-gradient(rgba(52,55,46,.30), rgba(52,55,46,.45)),
 
-        url('https://images.unsplash.com/photo-1516280440614-37939bbacd81?auto=format&fit=crop&w=1400&q=85') center/cover;
+        url('https://images.unsplash.com/photo-1516280440614-37939bbacd81?auto=format\&fit=crop\&w=1400\&q=85') center/cover;
 
       display: flex;
 
@@ -419,7 +421,9 @@
     .countdown {
 
       background:
-        linear-gradient(rgba(248,246,240,.86), rgba(248,246,240,.90)),
+
+        linear-gradient(rgba(233,229,218,.93), rgba(233,229,218,.93)),
+
         url('IMG_4629.webp') center 42% / cover no-repeat;
 
       text-align: center;
@@ -742,13 +746,11 @@
 
     .detail-card {
 
-      background: rgba(255,254,250,.88);
+      background: var(--cream);
 
       text-align: center;
 
       padding: 38px 25px;
-
-      backdrop-filter: blur(2px);
 
       border: 1px solid #eee9df;
 
@@ -839,11 +841,10 @@
     /* PLAYLIST */
 
     .playlist {
-
-      background: var(--white);
-
+      background:
+        linear-gradient(rgba(248,246,240,.82), rgba(248,246,240,.88)),
+        url('fondo-playlist.jpeg') center 48% / cover no-repeat;
       text-align: center;
-
     }
 
     .playlist-card {
@@ -852,11 +853,11 @@
 
       margin: auto;
 
-      background: var(--cream);
+      background: rgba(255,254,250,.91);
 
       padding: 22px;
 
-      border: 1px solid #eee9df;
+      border: 1px solid rgba(238,233,223,.9);
 
     }
 
@@ -960,37 +961,13 @@
 
     }
 
-    .playlist-embed {
-      width: 100%;
-      max-width: 520px;
-      margin: 0 auto;
-      overflow: hidden;
-      border-radius: 12px;
-      background: var(--sand);
-      box-shadow: 0 8px 24px rgba(54,48,36,.10);
-    }
-
-    .playlist-embed iframe {
-      display: block;
-      width: 100%;
-      min-height: 352px;
-      border: 0;
-    }
-
-    .playlist-caption a {
-      color: var(--olive);
-      text-decoration: underline;
-      text-underline-offset: 3px;
-    }
-
     /* REGAL */
 
     .gift {
-
       text-align: center;
-
-      background: var(--white);
-
+      background:
+        linear-gradient(rgba(248,246,240,.82), rgba(248,246,240,.88)),
+        url('fondo-regalo.jpeg') center 48% / cover no-repeat;
     }
 
     .gift h2 {
@@ -1134,9 +1111,9 @@
     /* PREGUNTES FREQÜENTS */
 
     .faq {
-
-      background: var(--cream);
-
+      background:
+        linear-gradient(rgba(248,246,240,.84), rgba(248,246,240,.90)),
+        url('fondo-preguntas.jpeg') center 48% / cover no-repeat;
     }
 
     .faq-list {
@@ -1269,12 +1246,12 @@
 
     }
 
-    footer h2 {
-
-      font-size: 42px;
-
-      margin-bottom: 8px;
-
+    .footer-logo {
+      display: block;
+      width: min(300px, 82vw);
+      height: auto;
+      margin: 0 auto 12px;
+      border-radius: 2px;
     }
 
     footer p {
@@ -1338,9 +1315,7 @@
       }
 
       .gallery-grid img:last-child {
-
-        grid-column: span 2;
-
+        grid-column: auto;
       }
 
       .rsvp-form {
@@ -1428,7 +1403,7 @@
 <body class="intro-active">
   <!-- INTRO: vídeo de benvinguda -->
   <div class="intro-screen" id="intro-screen" aria-label="Vídeo de benvinguda">
-    <video id="intro-video" autoplay muted playsinline webkit-playsinline preload="metadata">
+    <video id="intro-video" autoplay muted playsinline preload="auto">
       <source src="intro-laura-dani.mp4" type="video/mp4">
     </video>
     <button class="intro-enter" id="intro-enter" type="button">Entrar a la web</button>
@@ -1504,6 +1479,7 @@
       </p>
 
       <div class="story-number">13 anys d'amor</div>
+
     </div>
 
   </section>
@@ -1622,7 +1598,7 @@
 
             <img
 
-              src="https://st3.idealista.com/news/archivos/styles/fullwidth_xl/public/2022-02/sabadell_centro.jpg?VersionId=97BZvelfWEIvakPbroojz9GPRTbTfO0d&itok=Mu_fpFEc"
+              src="https://st3.idealista.com/news/archivos/styles/fullwidth_xl/public/2022-02/sabadell_centro.jpg?VersionId=97BZvelfWEIvakPbroojz9GPRTbTfO0d\&itok=Mu_fpFEc"
 
               alt="Església de Sant Fèlix a la plaça de Sant Roc de Sabadell"
 
@@ -1658,9 +1634,9 @@
 
             <a class="map-button"
 
-               href="https://www.google.com/maps/search/?api=1&query=Esglesia+Sant+Felix+Sabadell"
+               href="https://www.google.com/maps/search/?api=1\&query=Esglesia+Sant+Felix+Sabadell"
 
-               target="_blank" rel="noopener">
+               target="\_blank" rel="noopener">
 
               Com arribar-hi ↗
 
@@ -1680,7 +1656,7 @@
 
               src="https://3.bp.blogspot.com/-3Bw5lud0b5E/UHMOsSdtHeI/AAAAAAAAABo/vvnX3X-QDtQ/s1600/0040.jpg"
 
-              alt="Mas de Sant Lleí, a Vilanova del Vallès"
+              alt="Mas de Sant Jaume, a Vilanova del Vallès"
 
               loading="lazy">
 
@@ -1692,7 +1668,7 @@
 
             <div class="eyebrow">I després... a celebrar-ho!</div>
 
-            <h3>Mas de Sant Lleí</h3>
+            <h3>Mas de Sant Jaume</h3>
 
             <p>
 
@@ -1716,9 +1692,9 @@
 
             <a class="map-button"
 
-               href="https://www.google.com/maps/search/?api=1&query=Mas+de+Sant+Llei+Vilanova+del+Valles"
+               href="https://www.google.com/maps/search/?api=1\&query=Mas+de+Sant+Jaume+Vilanova+del+Valles"
 
-               target="_blank" rel="noopener">
+               target="\_blank" rel="noopener">
 
               Com arribar-hi ↗
 
@@ -1734,7 +1710,7 @@
 
         <strong>Com arribar-hi?</strong><br>
 
-        El desplaçament es farà amb transport propi. Mas de Sant Lleí
+        El desplaçament es farà amb transport propi. Mas de Sant Jaume
 
         disposa d'aparcament gratuït per als convidats.
 
@@ -1876,14 +1852,23 @@
 
       <div class="gallery-grid">
 
+        <img src="foto-galeria-1.jpeg" alt="Un record de Laura i Dani" loading="lazy">
+
+        <img src="foto-galeria-2.jpeg" alt="Laura i Dani junts" loading="lazy">
+
+        <img src="foto-galeria-3.jpeg" alt="Laura i Dani davant del mar" loading="lazy">
+
+
+
         <img src="IMG_4632.webp" alt="Laura i Dani junts durant la posta de sol" loading="lazy">
 
         <img src="IMG_4628%20(1).jpg" alt="El moment de la pedida de mà" loading="lazy">
-</div>
+
+      </div>
 
       <p class="gallery-note">
 
-Petits records d'una història que continua creixent.
+        Aquestes imatges són provisionals. Més endavant hi afegirem les nostres fotografies.
 
       </p>
 
@@ -1907,36 +1892,54 @@ Petits records d'una història que continua creixent.
 
       </div>
 
-   <div class="playlist-card">
+      <div class="playlist-card">
+
         <a class="playlist-link"
-           href="https://open.spotify.com/playlist/31ib9GbR8x6fOmzazHCkTk"
-           target="_blank" rel="noopener noreferrer"
-           aria-label="Obrir la playlist de Laura i Dani a Spotify">
-          <img src="IMG_4660.webp" alt="Imatge de la playlist de la boda de Laura i Dani" loading="lazy">
+
+           href="https://open.spotify.com/playlist/31ib9GbR8x6fOmzazHCkTk?si=tGo_b3ABRXSOENu28KzofQ\&utm_source=copy-link\&pt=64b27eb0588fcdf8783677344cea3919\&pi=MmobbMIPTs-u8"
+
+           target="\_blank" rel="noopener"
+
+           aria-label="Obrir la nostra playlist a Spotify">
+
+          <img
+
+            src="https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84/31ib9GbR8x6fOmzazHCkTk"
+
+            alt="Portada de la playlist de Laura i Dani a Spotify"
+
+            loading="lazy">
+
           <span class="playlist-overlay">
-            <span class="playlist-play">▶</span>
+
+            <span class="playlist-play">https://fonts.gstatic.com/s/e/notoemoji/17.0/25b6/32.png</span>
+
           </span>
+
         </a>
 
         <div class="playlist-embed">
           <iframe
             src="https://open.spotify.com/embed/playlist/31ib9GbR8x6fOmzazHCkTk?utm_source=generator&theme=0"
             title="Playlist de Laura i Dani a Spotify"
-            width="100%"
-            height="352"
-            frameborder="0"
+            width="100%" height="352" frameborder="0"
             allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
-            loading="lazy">
-          </iframe>
+            loading="lazy"></iframe>
         </div>
 
         <p class="playlist-caption">
-          <strong>La banda sonora de Laura & Dani</strong><br>
-          Podeu escoltar-la aquí mateix o
-          <a href="https://open.spotify.com/playlist/31ib9GbR8x6fOmzazHCkTk"
-             target="_blank" rel="noopener noreferrer">obrir-la directament a Spotify ↗</a>.
+
+          <strong>Obriu la playlist a Spotify</strong><br>
+
+          Feu clic a la portada per escoltar-la.
+
         </p>
-      </div></section>
+
+      </div>
+
+    </div>
+
+  </section>
 
   <!-- REGAL -->
 
@@ -1990,49 +1993,41 @@ Petits records d'una història que continua creixent.
 
       </div>
 
-      <form class="rsvp-form" id="rsvp-form">
+      <form class="rsvp-form" id="rsvp-form"
+            action="https://docs.google.com/forms/d/e/1FAIpQLScXghohy_ZnD9OQ3esgPt9gp0GqAvQsD2bhE3chwpf5w7umVA/formResponse"
+            method="POST" target="google-form-target">
 
-        <label for="name">Nom i cognoms</label>
+        <label for="name">Nom i cognoms *</label>
+        <input type="text" id="name" name="entry.1343552923" required
+               placeholder="Escriviu el vostre nom i cognoms">
 
-        <input type="text" id="name" name="Nom i cognoms"
-
-               required placeholder="Escriviu el vostre nom">
-
-        <label for="attendance">Podreu venir?</label>
-
-        <select id="attendance" name="Assistència" required>
-
+        <label for="attendance">Ens acompanyaràs en aquest dia? *</label>
+        <select id="attendance" name="entry.399329889" required>
           <option value="">Seleccioneu una opció</option>
-
-          <option value="Sí, hi seré!">Sí, hi seré!</option>
-
-          <option value="Malauradament, no podré venir">Malauradament, no podré venir</option>
-
+          <option value="Si, serà un plaer">Si, serà un plaer</option>
         </select>
 
-        <label for="food">Al·lèrgies, intoleràncies o necessitats alimentàries</label>
+        <label for="food">Tens alguna intolerància, al·lèrgia o necessitat alimentària?</label>
+        <textarea id="food" name="entry.1512645171"
+          placeholder="Explica'ns si hi ha alguna cosa que hàgim de tenir en compte."></textarea>
 
-        <textarea id="food" name="Al·lèrgies i intoleràncies"
+        <label for="special-request">Tens alguna petició especial que ens vulguis fer arribar?</label>
+        <textarea id="special-request" name="entry.477700268"
+          placeholder="Escriu aquí la teva petició."></textarea>
 
-          placeholder="Indiqueu-nos si hi ha alguna cosa que hàgim de tenir en compte."></textarea>
+        <label for="party">Què no pot faltar a la nostra festa?</label>
+        <textarea id="party" name="entry.12196469"
+          placeholder="Una cançó, una sorpresa, alguna idea...?"></textarea>
 
-        <button type="submit" class="main-button">
-
-          Enviar confirmació
-
-        </button>
-
-        <p id="form-message"></p>
-
+        <button type="submit" class="main-button">Enviar confirmació</button>
+        <p id="form-message" role="status" aria-live="polite"></p>
         <p class="deadline">
-
           Si us plau, confirmeu l'assistència abans del
-
           <strong>28 de febrer de 2027.</strong>
-
         </p>
-
       </form>
+      <iframe name="google-form-target" id="google-form-target" title="Enviament del formulari"
+              style="display:none" aria-hidden="true"></iframe>
 
     </div>
 
@@ -2066,7 +2061,7 @@ Petits records d'una història que continua creixent.
 
             a l'església de Sant Fèlix de Sabadell i, després, ens trobarem a
 
-            Mas de Sant Lleí per continuar la celebració.
+            Mas de Sant Jaume per continuar la celebració.
 
           </div>
 
@@ -2078,7 +2073,7 @@ Petits records d'una història que continua creixent.
 
           <div class="faq-answer">
 
-            Sí! Mas de Sant Lleí disposa d'aparcament gratuït per als convidats.
+            Sí! Mas de Sant Jaume disposa d'aparcament gratuït per als convidats.
 
           </div>
 
@@ -2170,7 +2165,7 @@ Petits records d'una història que continua creixent.
 
   <footer>
 
-    <h2>Laura & Dani</h2>
+    <img src="logo-laura-dani.jpeg" alt="Logo Laura & Dani" class="footer-logo">
 
     <p>24 · 06 · 2027</p>
 
@@ -2266,67 +2261,32 @@ Petits records d'una història que continua creixent.
 
     }
 
-    // CONFIRMACIÓ D'ASSISTÈNCIA
+    // CONFIRMACIÓ D'ASSISTÈNCIA AMB GOOGLE FORMS
+    const rsvpForm = document.getElementById('rsvp-form');
+    const googleFormFrame = document.getElementById('google-form-target');
+    const rsvpMessage = document.getElementById('form-message');
+    let rsvpSubmitted = false;
 
-    // Cal substituir TU_ID_FORMSPREE pel vostre identificador real.
+    rsvpForm.addEventListener('submit', function () {
+      rsvpSubmitted = true;
+      rsvpMessage.textContent = 'Enviant la confirmació...';
+      const submitButton = rsvpForm.querySelector('button[type="submit"]');
+      submitButton.disabled = true;
+      submitButton.textContent = 'Enviant...';
+    });
 
-    const form = document.getElementById('rsvp-form');
-
-    form.addEventListener('submit', async function(event) {
-
-      event.preventDefault();
-
-      const message = document.getElementById('form-message');
-
-      const endpoint = 'https://formspree.io/f/TU_ID_FORMSPREE';
-
-      message.textContent = 'Enviant la confirmació...';
-
-      try {
-
-        const response = await fetch(endpoint, {
-
-          method: 'POST',
-
-          body: new FormData(form),
-
-          headers: {
-
-            'Accept': 'application/json'
-
-          }
-
-        });
-
-        if (response.ok) {
-
-          message.textContent =
-
-            'Moltes gràcies! Hem rebut la vostra resposta. ♡';
-
-          form.reset();
-
-        } else {
-
-          message.textContent =
-
-            'No s’ha pogut enviar. Torneu-ho a provar més tard.';
-
-        }
-
-      } catch (error) {
-
-        message.textContent =
-
-          'Hi ha hagut un problema de connexió. Torneu-ho a provar.';
-
-      }
-
+    googleFormFrame.addEventListener('load', function () {
+      if (!rsvpSubmitted) return;
+      rsvpSubmitted = false;
+      rsvpMessage.textContent = 'Moltes gràcies! Hem rebut la vostra resposta. ♡';
+      rsvpForm.reset();
+      const submitButton = rsvpForm.querySelector('button[type="submit"]');
+      submitButton.disabled = false;
+      submitButton.textContent = 'Enviar confirmació';
     });
 
   </script>
 
 </body>
 
-</html>
 </html>
