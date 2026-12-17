@@ -157,7 +157,9 @@
       padding: 30px 20px;
 
       background:
-        linear-gradient(180deg, rgba(28,31,24,.34), rgba(28,31,24,.56)),
+
+        linear-gradient(rgba(25,30,23,.32), rgba(25,30,23,.45)),
+
         url('IMG_4631%20(1).jpg') center 54% / cover no-repeat;
 
     }
@@ -279,11 +281,10 @@
     /* HISTÒRIA */
 
     .story {
-
-      background: var(--white);
-
+      background:
+        linear-gradient(rgba(248,246,240,.84), rgba(248,246,240,.88)),
+        url('IMG_4633.webp') center 42% / cover no-repeat;
       text-align: center;
-
     }
 
     .story-content {
@@ -419,8 +420,10 @@
     .countdown {
 
       background:
+
         linear-gradient(rgba(248,246,240,.86), rgba(248,246,240,.90)),
-        url('IMG_4629.webp') center 42% / cover no-repeat;
+
+        url('IMG_4632.webp') center 42% / cover no-repeat;
 
       text-align: center;
 
@@ -719,11 +722,7 @@
     /* DETALLS */
 
     .details {
-
-      background:
-        linear-gradient(rgba(248,246,240,.87), rgba(248,246,240,.91)),
-        url('IMG_4633.webp') center 38% / cover no-repeat;
-
+      background: linear-gradient(rgba(248,246,240,.87), rgba(248,246,240,.91)), url('IMG_4629.webp') center 38% / cover no-repeat;
     }
 
     .detail-grid {
@@ -748,9 +747,8 @@
 
       padding: 38px 25px;
 
-      backdrop-filter: blur(2px);
-
       border: 1px solid #eee9df;
+      backdrop-filter: blur(2px);
 
     }
 
@@ -839,8 +837,7 @@
     /* PLAYLIST */
 
     .playlist {
-
-      background: var(--white);
+      background: linear-gradient(rgba(248,246,240,.88), rgba(248,246,240,.92)), url('Portada%201.jpeg') center / cover no-repeat;
 
       text-align: center;
 
@@ -961,35 +958,16 @@
     }
 
     .playlist-embed {
-      width: 100%;
-      max-width: 520px;
-      margin: 0 auto;
-      overflow: hidden;
-      border-radius: 12px;
-      background: var(--sand);
-      box-shadow: 0 8px 24px rgba(54,48,36,.10);
+      width: 100%; max-width: 520px; margin: 22px auto 0; overflow: hidden;
+      border-radius: 12px; background: var(--sand); box-shadow: 0 8px 24px rgba(54,48,36,.10);
     }
-
-    .playlist-embed iframe {
-      display: block;
-      width: 100%;
-      min-height: 352px;
-      border: 0;
-    }
-
-    .playlist-caption a {
-      color: var(--olive);
-      text-decoration: underline;
-      text-underline-offset: 3px;
-    }
+    .playlist-embed iframe { display: block; width: 100%; min-height: 352px; border: 0; }
 
     /* REGAL */
 
     .gift {
-
       text-align: center;
-
-      background: var(--white);
+      background: linear-gradient(rgba(248,246,240,.88), rgba(248,246,240,.92)), url('Portada%202.jpeg') center / cover no-repeat;
 
     }
 
@@ -1134,8 +1112,7 @@
     /* PREGUNTES FREQÜENTS */
 
     .faq {
-
-      background: var(--cream);
+      background: linear-gradient(rgba(248,246,240,.90), rgba(248,246,240,.94)), url('Portada%203.jpeg') center / cover no-repeat;
 
     }
 
@@ -1267,6 +1244,22 @@
 
       color: white;
 
+    }
+
+    .footer-logo {
+      display: block;
+      width: 180px;
+      max-width: min(48vw, 180px);
+      max-height: 140px;
+      object-fit: contain;
+      margin: 0 auto 20px;
+      padding: 9px;
+      background: #fffefa;
+      border-radius: 3px;
+    }
+
+    @media (max-width: 600px) {
+      .footer-logo { width: 150px; max-height: 120px; }
     }
 
     footer h2 {
@@ -1428,7 +1421,7 @@
 <body class="intro-active">
   <!-- INTRO: vídeo de benvinguda -->
   <div class="intro-screen" id="intro-screen" aria-label="Vídeo de benvinguda">
-    <video id="intro-video" autoplay muted playsinline webkit-playsinline preload="metadata">
+    <video id="intro-video" autoplay muted playsinline preload="auto">
       <source src="intro-laura-dani.mp4" type="video/mp4">
     </video>
     <button class="intro-enter" id="intro-enter" type="button">Entrar a la web</button>
@@ -1504,6 +1497,7 @@
       </p>
 
       <div class="story-number">13 anys d'amor</div>
+
     </div>
 
   </section>
@@ -1716,7 +1710,7 @@
 
             <a class="map-button"
 
-               href="https://www.google.com/maps/search/?api=1&query=Mas+de+Sant+Llei+Vilanova+del+Valles"
+               href="https://www.google.com/maps/search/?api=1&query=Mas+de+Sant+Jaume+Vilanova+del+Valles"
 
                target="_blank" rel="noopener">
 
@@ -1870,20 +1864,23 @@
 
         <h2>La nostra galeria</h2>
 
-        <p>Alguns dels moments que ens han portat fins aquí.</p>
+        <p>Ben aviat hi trobareu alguns dels nostres moments preferits.</p>
 
       </div>
 
       <div class="gallery-grid">
 
-        <img src="IMG_4632.webp" alt="Laura i Dani junts durant la posta de sol" loading="lazy">
+        <img src="Foto%20galer%C3%ADa%20posici%C3%B3n%201.jpeg" alt="Laura i Dani · fotografia 1" loading="lazy">
 
-        <img src="IMG_4628%20(1).jpg" alt="El moment de la pedida de mà" loading="lazy">
-</div>
+        <img src="Foto%20galer%C3%ADa%20posici%C3%B3n%202.jpeg" alt="Laura i Dani · fotografia 2" loading="lazy">
+
+        <img src="Foto%20galer%C3%ADa%20posici%C3%B3n%203.jpeg" alt="Laura i Dani · fotografia 3" loading="lazy">
+
+      </div>
 
       <p class="gallery-note">
 
-Petits records d'una història que continua creixent.
+        Tres moments que volem compartir amb vosaltres.
 
       </p>
 
@@ -1907,36 +1904,25 @@ Petits records d'una història que continua creixent.
 
       </div>
 
-   <div class="playlist-card">
-        <a class="playlist-link"
-           href="https://open.spotify.com/playlist/31ib9GbR8x6fOmzazHCkTk"
-           target="_blank" rel="noopener noreferrer"
-           aria-label="Obrir la playlist de Laura i Dani a Spotify">
-          <img src="IMG_4660.webp" alt="Imatge de la playlist de la boda de Laura i Dani" loading="lazy">
-          <span class="playlist-overlay">
-            <span class="playlist-play">▶</span>
-          </span>
+      <div class="playlist-card">
+
+        <a class="main-button" style="text-decoration:none;"
+           href="https://open.spotify.com/playlist/31ib9GbR8x6fOmzazHCkTk?si=tGo_b3ABRXSOENu28KzofQ&utm_source=copy-link&pt=64b27eb0588fcdf8783677344cea3919&pi=MmobbMIPTs-u8"
+           target="_blank" rel="noopener"
+           aria-label="Obrir la nostra playlist a Spotify">
+          Obriu la playlist a Spotify
         </a>
 
-        <div class="playlist-embed">
-          <iframe
-            src="https://open.spotify.com/embed/playlist/31ib9GbR8x6fOmzazHCkTk?utm_source=generator&theme=0"
-            title="Playlist de Laura i Dani a Spotify"
-            width="100%"
-            height="352"
-            frameborder="0"
-            allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
-            loading="lazy">
-          </iframe>
+        <p class="playlist-caption">Feu clic a l'enllaç per escoltar-la.</p>
+        <div class="playlist-embed" style="margin-top:22px;">
+          <iframe title="Playlist de Laura i Dani a Spotify" src="https://open.spotify.com/embed/playlist/31ib9GbR8x6fOmzazHCkTk?utm_source=generator" loading="lazy" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" allowfullscreen></iframe>
         </div>
 
-        <p class="playlist-caption">
-          <strong>La banda sonora de Laura & Dani</strong><br>
-          Podeu escoltar-la aquí mateix o
-          <a href="https://open.spotify.com/playlist/31ib9GbR8x6fOmzazHCkTk"
-             target="_blank" rel="noopener noreferrer">obrir-la directament a Spotify ↗</a>.
-        </p>
-      </div></section>
+      </div>
+
+    </div>
+
+  </section>
 
   <!-- REGAL -->
 
@@ -1998,15 +1984,15 @@ Petits records d'una història que continua creixent.
 
                required placeholder="Escriviu el vostre nom">
 
-        <label for="attendance">Podreu venir?</label>
+        <label for="attendance">Ens acompanyaràs en aquest dia?</label>
 
         <select id="attendance" name="Assistència" required>
 
           <option value="">Seleccioneu una opció</option>
 
-          <option value="Sí, hi seré!">Sí, hi seré!</option>
+          <option value="Si, serà un plaer">Si, serà un plaer</option>
 
-          <option value="Malauradament, no podré venir">Malauradament, no podré venir</option>
+          <option value="Que et penses, que posarem una opció per el &quot;no&quot;??? Doncs no">Que et penses, que posarem una opció per el &quot;no&quot;??? Doncs no</option>
 
         </select>
 
@@ -2015,6 +2001,18 @@ Petits records d'una història que continua creixent.
         <textarea id="food" name="Al·lèrgies i intoleràncies"
 
           placeholder="Indiqueu-nos si hi ha alguna cosa que hàgim de tenir en compte."></textarea>
+
+        <label for="special">Peticions especials</label>
+
+        <textarea id="special" name="Peticions especials"
+
+          placeholder="Hi ha alguna cosa que vulgueu comentar-nos?"></textarea>
+
+        <label for="party">Què no pot faltar a la festa?</label>
+
+        <textarea id="party" name="Festa"
+
+          placeholder="Expliqueu-nos què us agradaria trobar a la festa."></textarea>
 
         <button type="submit" class="main-button">
 
@@ -2033,6 +2031,7 @@ Petits records d'una història que continua creixent.
         </p>
 
       </form>
+      <iframe name="google-form-target" id="google-form-target" title="Enviament de confirmació" style="display:none;width:0;height:0;border:0;"></iframe>
 
     </div>
 
@@ -2125,21 +2124,6 @@ Petits records d'una història que continua creixent.
           </div>
 
         </details>
-
-        <details class="faq-item">
-
-          <summary>Els infants poden venir?</summary>
-
-          <div class="faq-answer">
-
-            I tant! Els infants també són benvinguts. Volem compartir aquest dia
-
-            amb tota la família.
-
-          </div>
-
-        </details>
-
       </div>
 
     </div>
@@ -2158,7 +2142,7 @@ Petits records d'una història que continua creixent.
 
       Si necessiteu qualsevol informació, podeu contactar amb nosaltres:<br><br>
 
-      <a href="tel:634606871">634 606 871</a><br>
+      <a href="tel:634605871">634 605 871</a><br>
 
       <a href="tel:619204767">619 204 767</a>
 
@@ -2169,6 +2153,8 @@ Petits records d'una història que continua creixent.
   <!-- PEU DE PÀGINA -->
 
   <footer>
+
+    <img src="Logo.jpeg" alt="Logotip de Laura i Dani" class="footer-logo" loading="lazy">
 
     <h2>Laura & Dani</h2>
 
@@ -2266,62 +2252,49 @@ Petits records d'una història que continua creixent.
 
     }
 
-    // CONFIRMACIÓ D'ASSISTÈNCIA
-
-    // Cal substituir TU_ID_FORMSPREE pel vostre identificador real.
-
+    // CONFIRMACIÓ D'ASSISTÈNCIA: enviament integrat a Google Forms
     const form = document.getElementById('rsvp-form');
+    const googleFrame = document.getElementById('google-form-target');
+    const formMessage = document.getElementById('form-message');
+    let waitingForGoogleResponse = false;
 
-    form.addEventListener('submit', async function(event) {
+    googleFrame.addEventListener('load', function () {
+      if (!waitingForGoogleResponse) return;
+      waitingForGoogleResponse = false;
+      formMessage.textContent = 'Moltes gràcies! La confirmació s’ha enviat. ♡';
+      form.reset();
+    });
 
+    form.addEventListener('submit', function (event) {
       event.preventDefault();
+      if (!form.reportValidity()) return;
 
-      const message = document.getElementById('form-message');
+      const googleForm = document.createElement('form');
+      googleForm.method = 'POST';
+      googleForm.action = 'https://docs.google.com/forms/d/e/1FAIpQLScXghohy_ZnD9OQ3esgPt9gp0GqAvQsD2bhE3chwpf5w7umVA/formResponse';
+      googleForm.target = 'google-form-target';
+      googleForm.acceptCharset = 'UTF-8';
+      googleForm.style.display = 'none';
 
-      const endpoint = 'https://formspree.io/f/TU_ID_FORMSPREE';
+      const values = [
+        ['entry.1343552923', document.getElementById('name').value.trim()],
+        ['entry.399329889', document.getElementById('attendance').value],
+        ['entry.1512645171', document.getElementById('food').value.trim()],
+        ['entry.477700268', document.getElementById('special').value.trim()],
+        ['entry.12196469', document.getElementById('party').value.trim()]
+      ];
 
-      message.textContent = 'Enviant la confirmació...';
+      values.forEach(([name, value]) => {
+        const field = document.createElement('input');
+        field.type = 'hidden'; field.name = name; field.value = value;
+        googleForm.appendChild(field);
+      });
 
-      try {
-
-        const response = await fetch(endpoint, {
-
-          method: 'POST',
-
-          body: new FormData(form),
-
-          headers: {
-
-            'Accept': 'application/json'
-
-          }
-
-        });
-
-        if (response.ok) {
-
-          message.textContent =
-
-            'Moltes gràcies! Hem rebut la vostra resposta. ♡';
-
-          form.reset();
-
-        } else {
-
-          message.textContent =
-
-            'No s’ha pogut enviar. Torneu-ho a provar més tard.';
-
-        }
-
-      } catch (error) {
-
-        message.textContent =
-
-          'Hi ha hagut un problema de connexió. Torneu-ho a provar.';
-
-      }
-
+      document.body.appendChild(googleForm);
+      waitingForGoogleResponse = true;
+      formMessage.textContent = 'Enviant la vostra confirmació...';
+      googleForm.submit();
+      window.setTimeout(() => googleForm.remove(), 5000);
     });
 
   </script>
